@@ -1,0 +1,119 @@
+\documentclass[letter, 10pt]{article}
+
+\usepackage{graphicx}
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{0.5pt}
+\def\columnseprulecolor{\color{black}}
+
+
+\usepackage{verbatim}
+\usepackage{ragged2e}
+
+\usepackage{float}
+
+\usepackage{geometry}
+\geometry{tmargin=50pt, bmargin=40pt, lmargin = 20pt, rmargin = 20pt}
+
+% \usepackage[T1]{fontenc}
+% \usepackage{helvet}
+
+
+\usepackage{mathtools}
+
+%\usepackage{undertilde}
+
+\usepackage[many]{tcolorbox}  % for COLORED BOXES (tikz and xcolor included)
+
+
+\definecolor{sub_def}{HTML}{F8D9AC}
+\definecolor{main_def}{HTML}{FAAC41}
+
+% DEFINITION BOXES
+\tcbset{
+    sharp corners,
+    colback = white,
+    before skip = 0.2cm,    % add extra space before the box
+    after skip = 0.5cm      % add extra space after the box
+}                           % setting global options for tcolorbox
+
+
+\newtcolorbox{boxDef}{
+    fontupper = \bf,
+    colback = sub_def,
+    boxrule = 0pt,
+    leftrule = 6pt,	
+    colframe = main_def % frame color
+}
+
+
+
+% TEMP THEOREMS
+
+\newtheorem{theorem}{Teorema}
+\newtheorem{coro}{Corolario}
+\newtheorem{lema}{Lema}
+\newtheorem{prop}{Proposición}
+\newtheorem{defin}{Definición}
+
+
+
+\begin{document}
+	
+\begin{center}
+	{\huge \textbf{Elementos importantes de Análisis Real}}\\
+	\vspace{0.2cm}
+	{\large Realizado por: David Alejandro Alquichire Rincón ('Alqui') \footnote{\textit{dalquichire@unal.edu.co}}}
+\end{center}
+
+
+\vspace{0.5cm}
+
+
+
+\begin{multicols}{2}
+[
+Cras commodo vulputate pulvinar. Curabitur at bibendum nisi. Vivamus sit amet mollis risus. Sed sem nisl, hendrerit non neque nec, sagittis maximus tortor. Ut quis enim consequat, venenatis nibh sit amet, finibus sapien. Donec porttitor varius purus sit amet scelerisque. Etiam condimentum at enim ut congue. Sed facilisis et lacus eget euismod. Suspendisse dignissim semper accumsan. Nullam interdum tincidunt sem ut lobortis. Integer id vehicula risus.
+]
+
+
+\begin{boxDef}
+	
+	\begin{defin}
+		Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque quis sem sit amet felis scelerisque auctor. Maecenas aliquam quam mauris, sit amet rhoncus leo maximus id. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Ut elit nisl, fringilla eget dignissim vel, maximus eget enim. Quisque sit amet sem porttitor sem eleifend tristique eu in purus. Aliquam ut aliquet tortor. Suspendisse vitae elit volutpat, tempor elit non, ultricies justo.
+	\end{defin}
+
+\end{boxDef}
+
+
+
+
+Pellentesque nec aliquam lorem, non semper velit. Quisque nec nisl urna. Curabitur consequat nulla ut elit accumsan lacinia. Cras elementum rutrum vestibulum. In ac cursus nibh. Nulla facilisi. Ut quam tellus, pharetra sit amet dolor ut, facilisis bibendum nunc. Nullam enim purus, congue mollis ullamcorper sit amet, posuere tincidunt nunc. Nullam id diam ut ante lacinia placerat id volutpat nisl. Nam ut bibendum ligula, id semper nulla. Pellentesque vel magna accumsan, facilisis nibh nec, consectetur nulla. Suspendisse bibendum justo id dapibus lacinia. Praesent tristique eu lectus in elementum.
+
+Sed sodales justo sit amet lectus viverra, eu cursus orci mattis. Nunc et consequat magna. Pellentesque aliquam pellentesque ligula. Nulla sit amet massa sit amet velit sollicitudin malesuada a non mauris. Integer odio arcu, euismod vel orci id, porta pretium leo. Morbi porttitor ultricies lectus a convallis. Mauris sed aliquet nisi. Morbi quis lorem sem.
+
+Praesent non semper metus, sed fringilla orci. Aenean rhoncus, libero nec cursus malesuada, lacus est vehicula arcu, vel tincidunt quam nibh eget elit. Curabitur ac elit lacinia, commodo enim ut, convallis felis. Curabitur sodales risus sit amet purus hendrerit, eget pellentesque purus pharetra. Ut dictum nisl sed metus dictum, eget finibus lorem malesuada. Cras rutrum orci sed hendrerit pretium. Sed eget viverra leo, rutrum fermentum metus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Maecenas commodo interdum tristique. Integer mattis viverra nibh vel facilisis. Praesent maximus sodales dapibus. Donec at commodo metus, eget dictum eros. Suspendisse potenti. Nullam arcu lacus, euismod eget elit eget, maximus congue erat. 
+
+\vspace{0.5cm}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale = 0.2]{ex.png}
+	\caption{Una imagen de ejemplo.}
+	\label{fig:enter-label}
+\end{figure}
+
+
+
+\end{multicols}
+
+
+\end{document}		
